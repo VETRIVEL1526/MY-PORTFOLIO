@@ -1,4 +1,4 @@
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -11,7 +11,7 @@ body {
   color: #fff;
 }
 
-/* Header / Navbar */
+
 header {
   position: fixed;
   width: 100%;
@@ -29,7 +29,7 @@ header {
   font-size: 26px;
   font-weight: 700;
 }
-.logo span {
+.logo b {
   color: #00f7ff;
 }
 
@@ -58,7 +58,7 @@ header {
   width: 100%;
 }
 
-/* Home Section */
+
 .home {
   height: 100vh;
   display: flex;
@@ -83,7 +83,7 @@ header {
   font-size: 3rem;
   margin-bottom: 10px;
 }
-.home-content h1 span {
+.home-content h1 b {
   color: #00f7ff;
   text-shadow: 0 0 15px #00f7ff;
 }
@@ -111,7 +111,7 @@ header {
   transform: scale(1.05);
 }
 
-/* About Section */
+
 .about {
   display: flex;
   justify-content: center;
@@ -135,7 +135,7 @@ header {
   font-size: 2rem;
   margin-bottom: 15px;
 }
-.about-text span {
+.about-text b {
   color: #00f7ff;
 }
 .about-text p {
@@ -143,12 +143,12 @@ header {
   line-height: 1.6;
 }
 
-/* Skills */
+
 .skills {
   padding: 120px 10%;
   text-align: center;
 }
-.skills h2 span {
+.skills h2 b {
   color: #00f7ff;
 }
 .skills-grid {
@@ -173,13 +173,13 @@ header {
   margin-bottom: 10px;
 }
 
-/* Contact */
+
 .contact {
   padding: 100px 10%;
   text-align: center;
   background: rgba(255,255,255,0.03);
 }
-.contact span {
+.contact b {
   color: #00f7ff;
 }
 .contact form {
@@ -208,7 +208,7 @@ header {
   cursor: pointer;
 }
 
-/* Footer */
+
 footer {
   text-align: center;
   padding: 20px;
@@ -217,7 +217,7 @@ footer {
   background: #0b0f1e;
 }
 
-/* Animations */
+
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
